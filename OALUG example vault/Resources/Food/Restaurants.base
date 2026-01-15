@@ -1,0 +1,40 @@
+filters:
+  and:
+    - file.hasTag("restaurant")
+formulas:
+  location: link(note["google-maps-link"], "test")
+views:
+  - type: map
+    name: Ogden Area
+    filters:
+      and:
+        - file.hasTag("restaurant")
+        - file.hasTag("ogden")
+    order:
+      - file.name
+      - formula.location
+    coordinates: note.coordinates
+    markerIcon: note.icon
+    markerColor: note.color
+    mapTiles:
+      - https://tiles.openfreemap.org/styles/liberty
+    mapTilesDark:
+      - https://tiles.openfreemap.org/styles/dark
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - file.tags
+  - type: map
+    name: All
+    coordinates: note.coordinates
+    markerIcon: note.icon
+    markerColor: note.color
+  - type: map
+    name: SLC
+    filters:
+      and:
+        - file.hasTag("slc")
+    coordinates: note.coordinates
+    markerIcon: note.icon
+    markerColor: note.color

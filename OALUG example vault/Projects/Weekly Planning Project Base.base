@@ -1,0 +1,41 @@
+filters:
+  and:
+    - file.tags.contains("kanban")
+    - file.name.contains("KB -")
+views:
+  - type: table
+    name: Active Projects
+    filters:
+      or:
+        - note["project status"] == "active"
+        - note["project status"] == "active long term"
+    order:
+      - project status
+      - file.name
+    sort:
+      - property: project status
+        direction: ASC
+      - property: project type
+        direction: ASC
+  - type: table
+    name: All Projects
+    order:
+      - project status
+      - project type
+      - file.name
+    sort:
+      - property: project status
+        direction: ASC
+  - type: table
+    name: Inactive Projects
+    filters:
+      or:
+        - note["project status"] == "todo"
+        - note["project status"] == "hiatus"
+    order:
+      - project status
+      - project type
+      - file.name
+    sort:
+      - property: project status
+        direction: ASC

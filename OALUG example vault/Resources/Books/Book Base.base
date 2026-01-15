@@ -1,0 +1,64 @@
+filters:
+  and:
+    - file.hasTag("📚Book")
+views:
+  - type: table
+    name: Currently Reading
+    filters:
+      or:
+        - status == "reading"
+        - status == "rereading"
+    order:
+      - status
+      - file.name
+      - start date
+    columnSize:
+      note.status: 140
+      file.name: 495
+  - type: table
+    name: Reading List
+    filters:
+      and:
+        - file.inFolder("Resources/Books and Articles/Books")
+        - and:
+            - file.hasTag("📚Book")
+            - and:
+                - status != "abandoned"
+                - status != "reference"
+                - status != "read"
+    order:
+      - status
+      - file.name
+      - start date
+    sort:
+      - property: status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    rowHeight: medium
+    image: note.localCover
+  - type: cards
+    name: All Books
+    filters:
+      and:
+        - file.inFolder("Resources//Books")
+        - file.hasTag("📚Book")
+    order:
+      - file.name
+      - author
+    sort:
+      - property: author
+        direction: ASC
+    image: note.localCover
+    imageFit: contain
+  - type: cards
+    name: Read in the last year
+    filters:
+      or:
+        - note["end date"] > "2024-10-24"
+        - note["start date"] > "2024-10-24"
+    sort:
+      - property: start date
+        direction: ASC
+    image: note.localCover
+    imageFit: contain

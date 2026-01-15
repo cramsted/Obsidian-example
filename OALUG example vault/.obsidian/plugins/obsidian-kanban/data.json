@@ -1,0 +1,8 @@
+{
+  "lane-width": 500,
+  "new-note-template": "Templates/Kanban Template.md",
+  "move-tags": true,
+  "move-dates": true,
+  "show-relative-date": true,
+  "archive-with-date": true
+}

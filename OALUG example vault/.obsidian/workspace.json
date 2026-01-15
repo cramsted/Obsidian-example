@@ -1,0 +1,278 @@
+{
+  "main": {
+    "id": "7333940ecc12fadf",
+    "type": "split",
+    "children": [
+      {
+        "id": "748aca79ba858580",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b4e66bef570f1757",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Archives/Daily Notes 2025/2025-12-09.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-12-09"
+            }
+          },
+          {
+            "id": "478b696ec36b766b",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Areas/Friends and Family/Conversations.base",
+                "viewName": "Overdue conversations"
+              },
+              "icon": "lucide-table",
+              "title": "Conversations"
+            }
+          },
+          {
+            "id": "1409214a2341098b",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a66725b77a8448d8",
+    "type": "split",
+    "children": [
+      {
+        "id": "76a878aa8c2e3d92",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c3f98648b6702f31",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7fd268b64d48ad6e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "02ff2e69b57ce7a2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "92fb00ac7d8d2ab2",
+    "type": "split",
+    "children": [
+      {
+        "id": "52fdf636125a5efd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "13fe8b7478110172",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Archives/Daily Notes 2025/2025-12-09.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2025-12-09"
+            }
+          },
+          {
+            "id": "8c59c940757b7219",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Archives/Daily Notes 2025/2025-12-09.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2025-12-09"
+            }
+          },
+          {
+            "id": "454f2e1d8952a67d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b383f92c9b3f9440",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2c86c705d35ce8e5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Archives/Daily Notes 2025/2025-12-09.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2025-12-09"
+            }
+          },
+          {
+            "id": "1d40c8d567c40a57",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-book-search-plugin:Create new book note": false,
+      "periodic-notes:Open today": false,
+      "obsidian-advanced-slides:Show Slide Preview": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
+    }
+  },
+  "active": "c3f98648b6702f31",
+  "lastOpenFiles": [
+    "Templates/Monthly Review template.md",
+    "Daily Notes/2026-01.md",
+    "Archives/Daily Notes 2025/2025-W52.md",
+    "Archives/Daily Notes 2025/2025-W51.md",
+    "Archives/Daily Notes 2025/2025-12-26.md",
+    "Archives/Daily Notes 2025/2025-12-22.md",
+    "Archives/Daily Notes 2025/2025-12-11.md",
+    "Archives/Daily Notes 2025/2025-12-17.md",
+    "Archives/Daily Notes 2025/2025-12-09.md",
+    "Zettelkasten/Main notes/9d. Ways to organize your notes.md",
+    "Archives/Daily Notes 2025",
+    "Archives",
+    "untitled folder",
+    "Zettelkasten/Main notes/9. Obsidian.md",
+    "Zettelkasten/Main notes/9c. Obsidian community plugins.md",
+    "Zettelkasten/Main notes/9b. Obsidian basic features.md",
+    "Resources/Example canvas.canvas",
+    "Daily Notes/2026-01-12.md",
+    "Zettelkasten/Resource notes/10-15-25 DeGoogling OALUG Meeting.md",
+    "Resources/Books/The Open Organization - Jim Whitehurst.md",
+    "Resources/Books/Hackers - Steven Levy.md",
+    "Resources/Books/Digital Minimalism - Cal Newport.md",
+    "Resources/Books/Building a Second Brain - Tiago Forte.md",
+    "Resources/Books/A System for Writing - Bob Doto.md",
+    "Resources/Books/A Mind For Numbers - Barbara Oakley PhD.md",
+    "Templates/Daily Notes.md",
+    "Zettelkasten/Main notes/attachments/web clipper.png",
+    "Zettelkasten/Main notes/attachments/vim mode.png",
+    "Zettelkasten/Main notes/attachments/Templater description.png",
+    "Zettelkasten/Main notes/attachments/slideshows.png",
+    "Zettelkasten/Main notes/attachments/Recording 20251202202743.m4a",
+    "Zettelkasten/Main notes/attachments/Recording 20251202202712.m4a",
+    "Zettelkasten/Main notes/attachments/Phone screenshot.png",
+    "Zettelkasten/Main notes/attachments/Obsidian pricing.png",
+    "Zettelkasten/Main notes/attachments/graph view.png",
+    "Zettelkasten/Main notes/attachments/example graph view.png",
+    "Zettelkasten/Main notes/attachments",
+    "Zettelkasten/Main notes/untitled folder",
+    "Daily Notes/2026-W03.md",
+    "Daily Notes/2026-W02.md",
+    "Templates/Weekly Review template.md",
+    "Projects/Weekly Planning Project Base.base",
+    "Daily Notes/2026-01-04.md",
+    "Areas/Friends and Family/Conversations.base",
+    "Areas/Friends and Family/Untitled",
+    "Resources/Books/Covers/Digital Minimalism - Cal Newport.jpg",
+    "Resources/Books/Covers/The Pragmatic Programmer - Andrew Hunt David Thomas.jpg",
+    "Resources/Books/kindle cloud books/Resources/Engineering/Vim/Nvim/personal projects/Kitchensink.nvim functionality flowchart.canvas"
+  ]
+}

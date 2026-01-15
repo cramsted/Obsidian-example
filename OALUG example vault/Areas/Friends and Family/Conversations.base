@@ -1,0 +1,34 @@
+filters:
+  and:
+    - file.tags.contains("conversation")
+    - '!file.path.contains("Templates")'
+formulas:
+  Untitled: (today().date() - note["last conversation"]).days.floor()
+properties:
+  formula.Untitled:
+    displayName: Days since last conversation
+views:
+  - type: table
+    name: Overdue conversations
+    filters:
+      and:
+        - note["last conversation"] < today().date() - (note["conversation frequency"] + "days")
+        - note["conversation status"] == "active"
+    order:
+      - formula.Untitled
+      - file.name
+      - last conversation
+    sort:
+      - property: formula.Untitled
+        direction: ASC
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: All conversations
+    order:
+      - formula.Untitled
+      - file.name
+      - last conversation
+    sort:
+      - property: file.name
+        direction: ASC
